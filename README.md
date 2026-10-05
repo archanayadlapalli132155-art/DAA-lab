@@ -117,3 +117,14 @@ This process continues until all vertices are included in the spanning tree.
 Conclusion :
 Prim's Algorithm successfully constructs a Minimum Spanning Tree while ensuring that all vertices are connected with the minimum possible total edge weight and without forming cycles.
 It is useful in applications such as network design, cable connections, road networks, and communication systems, where the goal is to connect all locations with minimum cost.
+
+
+practical 10:
+Summary:
+Kruskal’s algorithm finds the Minimum Spanning Tree (MST) of a weighted, connected graph.
+It first sorts all edges in increasing order of weight and then selects the smallest edge that does not form a cycle. 
+The Union-Find technique is used to efficiently detect cycles.
+
+Conclusion:
+Kruskal’s algorithm is an efficient greedy algorithm for finding a Minimum Spanning Tree.
+It is especially useful for graphs with relatively fewer edges and has a time complexity of O(E log E), where E is the number of edges.
