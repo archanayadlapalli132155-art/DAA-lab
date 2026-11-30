@@ -128,3 +128,19 @@ The Union-Find technique is used to efficiently detect cycles.
 Conclusion:
 Kruskal’s algorithm is an efficient greedy algorithm for finding a Minimum Spanning Tree.
 It is especially useful for graphs with relatively fewer edges and has a time complexity of O(E log E), where E is the number of edges.
+
+
+practical 11:
+summary:
+The Floyd–Warshall algorithm is a Dynamic Programming algorithm used to find the shortest paths between all pairs of vertices in a weighted graph. It uses an adjacency matrix to represent the graph and checks all possible intermediate vertices to find the minimum distance. The algorithm updates the distance matrix whenever a shorter path is found. It works with positive and negative edge weights but does not support negative weight cycles.
+
+conclusion:
+Thus, the Floyd–Warshall algorithm was successfully implemented using Python in Google Colab. The program calculates the shortest distances between all pairs of vertices in a graph using Dynamic Programming. The output displays the final shortest distance matrix, demonstrating how the algorithm finds optimal paths efficiently.
+
+
+practical 12:
+summary:
+The Travelling Salesman Problem (TSP) is a well-known optimization problem in computer science. The main objective is to find the shortest possible route that visits every city exactly once and returns to the starting city. In this program, the Brute Force method is used to generate all possible routes and calculate their total travel costs. The route with the minimum cost is selected as the optimal solution.
+
+conclusion:
+Thus, the Travelling Salesman Problem was successfully implemented using Python in Google Colab. The program generates all possible routes, calculates their travel costs, and identifies the route with the minimum cost. This algorithm helps in understanding optimization problems and route planning. However, the Brute Force method is suitable mainly for a small number of cities because its execution time increases rapidly as the number of cities increases.
